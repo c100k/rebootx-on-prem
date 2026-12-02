@@ -17,7 +17,7 @@
         "test": "tsc"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.4",
+        "@biomejs/biome": "^2.6.9",
         "tsoa": "^6.6.0",
         "typescript": "^6.0.3"
     }
